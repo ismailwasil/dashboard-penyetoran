@@ -873,11 +873,10 @@ async function hashText(text) {
 document.addEventListener("DOMContentLoaded", function () {
   // Hash SHA-256 dari "asetmail" (teks asli tidak tertulis di kode maupun localStorage)
   const DEFAULT_HASH =
-    "8f86827c9d43f35854b2f0606b6a88a0f087e401d0e8f48c014231b3564c2419";
+    "380c992f9734397e3b7b7f0769ca50471c8d4a853fd48f1a8c1f10aad4cb1d2b";
 
-  if (!localStorage.getItem("passwordHash")) {
-    localStorage.setItem("passwordHash", DEFAULT_HASH);
-  }
+  // Langsung perbarui nilai di localStorage agar menimpa hash lama yang salah
+  localStorage.setItem("passwordHash", DEFAULT_HASH);
 
   const btnDocument = document.getElementById("btnDocument");
   const modalPass = document.getElementById("modalPass");
