@@ -476,8 +476,12 @@ th {
 
 .mini th {
     cursor: default;
-    background: var(--primary);
+    background: var(--kDate-cl);
     color: var(--thText);
+}
+
+.titleChartTbl {
+    color: var(--kDate-cl);
 }
 
 .filter-row th {
