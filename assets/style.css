@@ -14,6 +14,7 @@
     --kMonth-cl: #00773c;
     --kDate-cl: #b96102;
     --kTx-cl: #008383;
+    --thText: #f3f5f4;
 }
 
 :root[data-theme=dark] {
@@ -31,6 +32,7 @@
     --kMonth-cl: #00b45a;
     --kDate-cl: #cc6b03;
     --kTx-cl: #01c5c5;
+    --thText: #e9e9e9;
 }
 
 * {
@@ -473,7 +475,9 @@ th {
 }
 
 .mini th {
-    cursor: default
+    cursor: default;
+    background: var(--primary);
+    color: var(--thText);
 }
 
 .filter-row th {
